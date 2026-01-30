@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@theme {
+  --color-sage-50: #f4f7f5;
+  --color-sage-100: #e3ebe6;
+  --color-sage-200: #c5d8cf;
+  --color-sage-300: #9dbba8;
+  --color-sage-400: #769c84;
+  --color-sage-500: #568066;
+  --color-sage-600: #41654f;
+  --color-sage-700: #355140;
+
+  --color-beige-50: #fbfaf9;
+  --color-beige-100: #f5f2ed;
+  --color-beige-200: #ebe3d9;
+  --color-beige-300: #decabb;
+  --color-beige-400: #cca995;
+  --color-beige-500: #bd8b71;
+
+  --color-clinic-bg: #fbfbfb;
+  --color-clinic-pill: #e0e8e9;
+  --color-clinic-cream: #f4f1ea;
+  --color-clinic-teal: #2a4e4e;
+
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "Inter", sans-serif;
+}
+
+/* Custom Base Styles */
+@layer base {
+  body {
+    background-color: var(--color-clinic-bg);
+    color: var(--color-slate-800);
+    /* Slate is built-in? Yes usually */
+    font-family: var(--font-sans);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-serif);
+  }
+}
+
+@layer utilities {
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    /* IE and Edge */
+    scrollbar-width: none;
+    /* Firefox */
+  }
+
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+}
